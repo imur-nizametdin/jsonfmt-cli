@@ -1,0 +1,9 @@
+[project]
+name = "jsonfmt-cli"
+version = "0.1.0"
+description = "Pretty-print JSON files and sort their keys in place"
+authors = [{ name = "imur-nizametdin" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+jsonfmt = "jsonfmt.cli:main"
