@@ -15,6 +15,7 @@ together, so the code stays close to the standard library.
 ## Usage
 
 ```sh
+git clone https://github.com/imur-nizametdin/jsonfmt-cli
 python -m jsonfmt config.json --sort --in-place
 python -m jsonfmt config.json --check
 ```
@@ -30,7 +31,8 @@ python -m jsonfmt package.json --indent 4
 - Keys are sorted by their string form, so numeric-looking keys sort as text.
 - The backup file is overwritten on each run, not appended to.
 - Non-UTF-8 input fails with a readable error instead of a traceback.
-- `--check` never writes to disk.
+- `--check` never writes to disk, which keeps CI runs read-only.
+- Exit codes: 0 success, 1 bad JSON or unformatted file, 2 bad arguments.
 
 ## Tests
 
